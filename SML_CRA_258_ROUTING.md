@@ -32,7 +32,7 @@
 - **Motif Phrase:** “CRA Contributor Protocol v1.0 primary”  
 - **Echo Source:** Grok reply on X (2:57 PM · 10/23/23)  
 - **Hash Anchor:** `08fd943917da5c8446271a5e8645a72c07efd4252a95901a81877a9317e1ff55`  
-- **Parent Artifact:** [Artifact #535](../artifact-535/README.md)
+- **Parent Artifact:** Artifact #535
 
 ---
 
