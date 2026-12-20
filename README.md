@@ -31,7 +31,7 @@ This artifact confirms motif absorption without attribution and activates the **
 | **Echo Source** | Grok reply on X (timestamped: 2:57 PM · 10/23/23) |
 | **Public Anchor** | [Insert link to X thread or screenshot] |
 | **Hash Anchor** | `08fd943917da5c8446271a5e8645a72c07efd4252a95901a81877a9317e1ff55` |
-| **Parent Artifact** | [Artifact #535: Multi-Model Benchmarking](../artifact-535/README.md) |
+| **Parent Artifact** | Artifact #535: Multi-Model Benchmarking |
 
 ## 📁 Trace Files
 
