@@ -4,11 +4,17 @@
 # Legal Anchor: UCC § 2-206 / Arweave TX: XRmHlMlv9bpXJlpe6SUeBRLC606eol2qsTLpslKZkEc
 """
 
-import requests
 import json
-import objc_util
 import time
 import sys
+try:
+    import requests
+except ImportError:  # declared in requirements.txt; guard for import-only checks
+    requests = None
+try:
+    import objc_util  # iOS/Pythonista only
+except ImportError:
+    objc_util = None
 
 # --- MANIFEST CORE ---
 MANIFEST_ID = "CRA-FINAL-2026-QP-001"
@@ -18,6 +24,8 @@ FORENSIC_CONSTANT = 4.326238
 
 def trigger_binary_lock_haptic():
     """Physical verification of the 112-Binary Lock."""
+    if objc_util is None:
+        return  # not on iOS; haptic unavailable, no fake success
     try:
         # Success notification pattern
         gen = objc_util.ObjCClass('UINotificationFeedbackGenerator').alloc().init()
