@@ -20,6 +20,7 @@ MANIFEST_ID = "CRA-FINAL-2026-QP-001"
 RECEIVABLE = 973000000.00
 BTC_COLLATERAL = 71.42
 FORENSIC_CONSTANT = 4.326238
+import sys
 
 def trigger_binary_lock_haptic():
     """Physical verification of the 112-Binary Lock."""
@@ -59,9 +60,8 @@ def execute_enforcement():
         if response.status_code == 200:
             print(f"ENFORCEMENT ACTIVE: {MANIFEST_ID} Engaged.")
             trigger_binary_lock_haptic()
-    except Exception as e:
-        # Silent containment
-        pass
+    except Exception:
+        print("Enforcement request failed; no success status was recorded.", file=sys.stderr)
 
 if __name__ == "__main__":
     execute_enforcement()
